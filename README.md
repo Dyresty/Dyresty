@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Rochan
 
-🚀 Machine Learning & Computer Vision Enthusiast | 🛠 Autonomous Systems & Deep Learning | 🎲 Game Development Hobbyist | <br>❤️ Travel and Music Enthusiast 
+🚀 Machine Learning & Computer Vision Enthusiast | 🛠 Autonomous Systems & Deep Learning | 🎲 Game Development Hobbyist | ❤️ Travel and Music Enthusiast 
 
 I am currently doing my Masters in Autonomous Driving at Hochschule Coburg. I'm a passionate student and researcher exploring the frontiers of Computer Vision, Deep Learning, and Autonomous Systems.<br><br>I am also learning German and Music :)
 
